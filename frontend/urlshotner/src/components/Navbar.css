@@ -1,0 +1,73 @@
+.navbar-container{
+    height: 100px;
+    width: 100vw;
+
+    /* background-color: green; */
+
+    padding: 15px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-bottom: 1px solid black;
+
+    border-radius: 10px;
+}
+
+/* left section */
+.left-section{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.right-part{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+/* right section */
+.right-section{
+    height: 100%;
+    width: 100px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+    /* background-color: red; */
+}
+.profile-image{
+    height: 65px;
+    width: 65px;
+
+    overflow: hidden;
+
+    border-radius: 55px;
+    border: 1px solid black;
+}
+
+.option{
+    height: 50px;
+    width: 20px;
+}
+.option button{
+    height: 100%;
+    width: 100%;
+
+    border: none;
+
+    background: none;
+}
+
+.option button:hover{
+    cursor: pointer;
+}
