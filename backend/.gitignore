@@ -1,0 +1,4 @@
+.env
+node_modules/
+Readme.md
+.DS_Store
